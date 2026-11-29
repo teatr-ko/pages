@@ -187,8 +187,8 @@
       "persons": [
         {
           "has_page": true,
-          "name": "Моцок Любов,&nbsp;членкиня&nbsp;НСТДУ",
-          "page_url": "/troupe/lmotsok/",
+          "name": "Первун&nbsp;Світлана",
+          "page_url": "/troupe/spervun/",
           "role": "Мавра, донька Андронаті і&nbsp;Мидори"
         },
         {
@@ -245,7 +245,14 @@
       "role": "Раду, чоловік Маври, циганський ватага"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Моцок Любов,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/lmotsok/",
+          "role": "Стара&nbsp;циганка"
+        }
+      ],
       "role": "Стара циганка"
     },
     {
