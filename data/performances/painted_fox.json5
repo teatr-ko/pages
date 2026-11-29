@@ -66,7 +66,14 @@
   "name": "Фарбований&nbsp;лис",
   "personages": [
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Глік&nbsp;Богдан",
+          "page_url": "/troupe/glikbogdan/",
+          "role": "Ведмідь"
+        }
+      ],
       "role": "Ведмідь"
     },
     {
@@ -103,7 +110,14 @@
       "role": "Заєць 2-й"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Лаюк&nbsp;Арсен",
+          "page_url": "/troupe/layukarsen/",
+          "role": "Кабан"
+        }
+      ],
       "role": "Кабан"
     },
     {
@@ -140,11 +154,25 @@
       "role": "Мавпа 2-а"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Глік&nbsp;Богдан",
+          "page_url": "/troupe/glikbogdan/",
+          "role": "Пес&nbsp;1-й"
+        }
+      ],
       "role": "Пес 1-й"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Лаюк&nbsp;Арсен",
+          "page_url": "/troupe/layukarsen/",
+          "role": "Пес&nbsp;2-й"
+        }
+      ],
       "role": "Пес 2-й"
     }
   ],
