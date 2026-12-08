@@ -1,0 +1,143 @@
+{
+  "_page": {
+    "output": "performances/nich_pered_rizdwom/index.html",
+    "template": "teatr/performance"
+  },
+  "addition": "<p style=\"text-align: center;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Коли над Диканькою сходить різдвяна ніч, у повітрі пахне кутею, лунають колядки, парубки залицяються до дівчат, а за людськими вікнами починає коїтися справжня чортівня!</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; У цьому світі кумедних пригод, палких почуттів і неймовірних витівок поруч живуть красуня Оксана, закоханий коваль Вакула, хитра Солоха та сам чорт, який, здається, має власні плани на це Різдво.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Гоголівська фантазія, гострий народний гумор, колоритні характери, українські пісні, звичаї та магія Святвечора створюють особливу атмосферу, у якій сміх межує з дивом, а любов здатна подолати навіть найхитріші перепони.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &laquo;Ніч перед Різдвом&raquo; &mdash; це Диканька, якої ви ще не бачили, Різдво, якого ви не забудете, і Гоголь, який нарешті завітає до Коломиї!</span></p>",
+  "additional_director_info": "",
+  "author": "М. Гоголь",
+  "director": "Шевченко&nbsp;Владислав",
+  "director_has_page": false,
+  "director_page_url": null,
+  "duration": "",
+  "gallery": [],
+  "genre": "Музична&nbsp;комедія",
+  "name": "Ніч перед&nbsp;Різдвом",
+  "personages": [
+    {
+      "persons": [],
+      "role": "Вакула"
+    },
+    {
+      "persons": [],
+      "role": "Голова, Пацюк"
+    },
+    {
+      "persons": [],
+      "role": "Гриць, козак 2"
+    },
+    {
+      "persons": [],
+      "role": "Дружина пацюка"
+    },
+    {
+      "persons": [],
+      "role": "Дяк, сотник"
+    },
+    {
+      "persons": [],
+      "role": "Дячиха"
+    },
+    {
+      "persons": [],
+      "role": "Кум Панас"
+    },
+    {
+      "persons": [],
+      "role": "Микола, козак 1"
+    },
+    {
+      "persons": [],
+      "role": "Мірчиха"
+    },
+    {
+      "persons": [],
+      "role": "Одарка"
+    },
+    {
+      "persons": [],
+      "role": "Оксана"
+    },
+    {
+      "persons": [],
+      "role": "Остап Шуваленко"
+    },
+    {
+      "persons": [],
+      "role": "Панасиха"
+    },
+    {
+      "persons": [],
+      "role": "Переперчиха"
+    },
+    {
+      "persons": [],
+      "role": "Солоха"
+    },
+    {
+      "persons": [],
+      "role": "Ткачиха"
+    },
+    {
+      "persons": [],
+      "role": "Торохтійка"
+    },
+    {
+      "persons": [],
+      "role": "Уляна"
+    },
+    {
+      "persons": [],
+      "role": "Химка"
+    },
+    {
+      "persons": [],
+      "role": "Чорт, Потьомкін"
+    },
+    {
+      "persons": [],
+      "role": "Чортиха, Катерина"
+    },
+    {
+      "persons": [],
+      "role": "Чортиха, Стац-Дама"
+    },
+    {
+      "persons": [],
+      "role": "Чуб"
+    }
+  ],
+  "premiere": "06.12.2026",
+  "staff": [
+    {
+      "has_page": false,
+      "name": "Юшкевич&nbsp;Ольга",
+      "page_url": null,
+      "role": "Автор&nbsp;інсценізації"
+    },
+    {
+      "has_page": false,
+      "name": "Майструк&nbsp;Назар",
+      "page_url": null,
+      "role": "Художник-постановник"
+    },
+    {
+      "has_page": false,
+      "name": "Мельник&nbsp;Світлана",
+      "page_url": null,
+      "role": "Балетмейстер"
+    },
+    {
+      "has_page": false,
+      "name": "Зайко&nbsp;Наталя",
+      "page_url": null,
+      "role": "Хормейстер"
+    },
+    {
+      "has_page": true,
+      "name": "Мардарій&nbsp;Роман,&nbsp;член&nbsp;НСТДУ",
+      "page_url": "/troupe/rmardariy/",
+      "role": "Асистент&nbsp;режисера"
+    }
+  ]
+}
