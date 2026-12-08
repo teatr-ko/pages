@@ -133,6 +133,12 @@
       "persons": [
         {
           "has_page": true,
+          "name": "Гладирук&nbsp;Оксана",
+          "page_url": "/troupe/gladyruk_o/",
+          "role": "Снігова Королева,&nbsp;Сніговик"
+        },
+        {
+          "has_page": true,
           "name": "Курко Оксана,&nbsp;членкиня&nbsp;НСТДУ",
           "page_url": "/troupe/okurko/",
           "role": "Снігова Королева,&nbsp;Сніговик"
@@ -142,6 +148,12 @@
     },
     {
       "persons": [
+        {
+          "has_page": true,
+          "name": "Сагалюк&nbsp;Катерина",
+          "page_url": "/troupe/novyckak/",
+          "role": "Фея"
+        },
         {
           "has_page": true,
           "name": "Чиборак&nbsp;Уляна",
