@@ -3,14 +3,20 @@
     "output": "performances/nich_pered_rizdwom/index.html",
     "template": "teatr/performance"
   },
-  "addition": "<p style=\"text-align: center;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Коли над Диканькою сходить різдвяна ніч, у повітрі пахне кутею, лунають колядки, парубки залицяються до дівчат, а за людськими вікнами починає коїтися справжня чортівня!</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; У цьому світі кумедних пригод, палких почуттів і неймовірних витівок поруч живуть красуня Оксана, закоханий коваль Вакула, хитра Солоха та сам чорт, який, здається, має власні плани на це Різдво.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Гоголівська фантазія, гострий народний гумор, колоритні характери, українські пісні, звичаї та магія Святвечора створюють особливу атмосферу, у якій сміх межує з дивом, а любов здатна подолати навіть найхитріші перепони.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &laquo;Ніч перед Різдвом&raquo; &mdash; це Диканька, якої ви ще не бачили, Різдво, якого ви не забудете, і Гоголь, який нарешті завітає до Коломиї!</span></p>",
+  "addition": "<p style=\"text-align: center;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Коли над Диканькою сходить різдвяна ніч, у повітрі пахне кутею, лунають колядки, парубки залицяються до дівчат, а за людськими вікнами починає коїтися справжня чортівня!</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; У цьому світі кумедних пригод, палких почуттів і неймовірних витівок поруч живуть красуня Оксана, закоханий коваль Вакула, хитра Солоха та сам чорт, який, здається, має власні плани на це Різдво.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Гоголівська фантазія, гострий народний гумор, колоритні характери, українські пісні, звичаї та магія Святвечора створюють особливу атмосферу, у якій сміх межує з дивом, а любов здатна подолати навіть найхитріші перепони.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &laquo;Ніч перед Різдвом&raquo; &mdash; це Диканька, якої ви ще не бачили, Різдво, якого ви не забудете, і Гоголь, який нарешті завітає до Коломиї!</span></p>\r\n<p style=\"text-align: center;\">&nbsp;</p>\r\n<p style=\"text-align: left;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Прем'єра відбулася 06.12.2026 р.</span></p>",
   "additional_director_info": "",
   "author": "М. Гоголь",
   "director": "Шевченко&nbsp;Владислав",
   "director_has_page": false,
   "director_page_url": null,
   "duration": "",
-  "gallery": [],
+  "gallery": [
+    {
+      "title": "",
+      "url": "/korg/kol/portals/teatr/performances/nich_pered_rizdwom/img_3502_fh_gal_ix.jpeg",
+      "url_small": "/korg/kol/portals/teatr/performances/nich_pered_rizdwom/img_3502_gallery.jpeg"
+    }
+  ],
   "genre": "Музична&nbsp;комедія",
   "name": "Ніч перед&nbsp;Різдвом",
   "personages": [

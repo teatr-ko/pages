@@ -518,7 +518,10 @@
         "url": "/performances/nich_na_polonyni/"
       },
       {
-        "image": null,
+        "image": {
+          "name": "",
+          "url": "/korg/kol/portals/teatr/performances/nich_pered_rizdwom/img_3502_fh_gal_ix.jpeg"
+        },
         "name": "Ніч перед&nbsp;Різдвом",
         "url": "/performances/nich_pered_rizdwom/"
       }
