@@ -3,7 +3,7 @@
     "output": "performances/nich_pered_rizdwom/index.html",
     "template": "teatr/performance"
   },
-  "addition": "<p style=\"text-align: center;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Коли над Диканькою сходить різдвяна ніч, у повітрі пахне кутею, лунають колядки, парубки залицяються до дівчат, а за людськими вікнами починає коїтися справжня чортівня!</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; У цьому світі кумедних пригод, палких почуттів і неймовірних витівок поруч живуть красуня Оксана, закоханий коваль Вакула, хитра Солоха та сам чорт, який, здається, має власні плани на це Різдво.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Гоголівська фантазія, гострий народний гумор, колоритні характери, українські пісні, звичаї та магія Святвечора створюють особливу атмосферу, у якій сміх межує з дивом, а любов здатна подолати навіть найхитріші перепони.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &laquo;Ніч перед Різдвом&raquo; &mdash; це Диканька, якої ви ще не бачили, Різдво, якого ви не забудете, і Гоголь, який нарешті завітає до Коломиї!</span></p>\r\n<p style=\"text-align: center;\">&nbsp;</p>\r\n<p style=\"text-align: left;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Прем'єра відбулася 06.12.2026 р.</span></p>",
+  "addition": "<p style=\"text-align: center;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">Коли над Диканькою сходить різдвяна ніч, у повітрі пахне кутею, лунають колядки, парубки залицяються до дівчат, а за людськими вікнами починає коїтися справжня чортівня!</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; У цьому світі кумедних пригод, палких почуттів і неймовірних витівок поруч живуть красуня Оксана, закоханий коваль Вакула, хитра Солоха та сам чорт, який, здається, має власні плани на це Різдво.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Гоголівська фантазія, гострий народний гумор, колоритні характери, українські пісні, звичаї та магія Святвечора створюють особливу атмосферу, у якій сміх межує з дивом, а любов здатна подолати навіть найхитріші перепони.</span><br /><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &laquo;Ніч перед Різдвом&raquo; &mdash; це Диканька, якої ви ще не бачили, Різдво, якого ви не забудете, і Гоголь, який нарешті завітає до Коломиї!</span></p>\r\n<p style=\"text-align: center;\">&nbsp;</p>\r\n<p style=\"text-align: left;\"><span style=\"font-size: medium; font-family: 'book antiqua', palatino;\">&nbsp;</span></p>",
   "additional_director_info": "",
   "author": "М. Гоголь",
   "director": "Шевченко&nbsp;Владислав",
@@ -21,95 +21,262 @@
   "name": "Ніч перед&nbsp;Різдвом",
   "personages": [
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Глушко&nbsp;Вячеслав",
+          "page_url": "/troupe/glushko/",
+          "role": "Вакула"
+        }
+      ],
       "role": "Вакула"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Максимчук&nbsp;Іван",
+          "page_url": "/troupe/maksymchuk_m/",
+          "role": "Голова,&nbsp;Пацюк"
+        }
+      ],
       "role": "Голова, Пацюк"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Лаюк&nbsp;Арсен",
+          "page_url": "/troupe/layukarsen/",
+          "role": "Гриць, козак&nbsp;2"
+        }
+      ],
       "role": "Гриць, козак 2"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Курко Оксана,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/okurko/",
+          "role": "Дружина&nbsp;пацюка"
+        }
+      ],
       "role": "Дружина пацюка"
     },
     {
-      "persons": [],
-      "role": "Дяк, сотник"
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Філімонов Артур,&nbsp;член&nbsp;НСТДУ",
+          "page_url": "/troupe/filimonov/",
+          "role": "Дяк, сотник,&nbsp;Пацюк"
+        }
+      ],
+      "role": "Дяк, сотник, Пацюк"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Філімонова Олександра,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/oskrygunec/",
+          "role": "Дячиха"
+        }
+      ],
       "role": "Дячиха"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Мардарій&nbsp;Роман,&nbsp;член&nbsp;НСТДУ",
+          "page_url": "/troupe/rmardariy/",
+          "role": "Кум&nbsp;Панас"
+        }
+      ],
       "role": "Кум Панас"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Никируй&nbsp;Олег",
+          "page_url": "/troupe/nykyrujoleg/",
+          "role": "Микола, козак&nbsp;1"
+        }
+      ],
       "role": "Микола, козак 1"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Комарова&nbsp;Надія, з.а. України,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/nkomarova/",
+          "role": "Мірчиха"
+        }
+      ],
       "role": "Мірчиха"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Якубів Ольга,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/ohnatiuk/",
+          "role": "Одарка"
+        }
+      ],
       "role": "Одарка"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Феняк&nbsp;Вікторія",
+          "page_url": "/troupe/185/",
+          "role": "Оксана"
+        }
+      ],
       "role": "Оксана"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Новицький&nbsp;Захарій,&nbsp;член&nbsp;НСТДУ",
+          "page_url": "/troupe/znovytskiy/",
+          "role": "Остап&nbsp;Шуваленко"
+        }
+      ],
       "role": "Остап Шуваленко"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Гладирук&nbsp;Оксана",
+          "page_url": "/troupe/gladyruk_o/",
+          "role": "Панасиха"
+        },
+        {
+          "has_page": true,
+          "name": "Первун&nbsp;Світлана",
+          "page_url": "/troupe/spervun/",
+          "role": "Панасиха"
+        }
+      ],
       "role": "Панасиха"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Гладирук&nbsp;Оксана",
+          "page_url": "/troupe/gladyruk_o/",
+          "role": "Переперчиха"
+        }
+      ],
       "role": "Переперчиха"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Катеринчук&nbsp;Марія",
+          "page_url": "/troupe/mkaterynchuk/",
+          "role": "Солоха"
+        }
+      ],
       "role": "Солоха"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Моцок Любов,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/lmotsok/",
+          "role": "Ткачиха"
+        }
+      ],
       "role": "Ткачиха"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Угорська-Геник Галина,&nbsp;членкиня&nbsp;НСТДУ",
+          "page_url": "/troupe/huhorska/",
+          "role": "Торохтійка"
+        }
+      ],
       "role": "Торохтійка"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Чиборак&nbsp;Уляна",
+          "page_url": "/troupe/uchuborak/",
+          "role": "Уляна"
+        }
+      ],
       "role": "Уляна"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Петрик&nbsp;Інна",
+          "page_url": "/troupe/petryk_i/",
+          "role": "Химка"
+        }
+      ],
       "role": "Химка"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": false,
+          "name": "Глік&nbsp;Богдан",
+          "page_url": null,
+          "role": "Чорт,&nbsp;Потьомкін"
+        }
+      ],
       "role": "Чорт, Потьомкін"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Сагалюк&nbsp;Катерина",
+          "page_url": "/troupe/novyckak/",
+          "role": "Чортиха,&nbsp;Катерина"
+        }
+      ],
       "role": "Чортиха, Катерина"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Мардарович&nbsp;Соломія",
+          "page_url": "/troupe/mardarovych/",
+          "role": "Чортиха,&nbsp;Стац-Дама"
+        }
+      ],
       "role": "Чортиха, Стац-Дама"
     },
     {
-      "persons": [],
+      "persons": [
+        {
+          "has_page": true,
+          "name": "Базилевич&nbsp;Богдан,&nbsp;член&nbsp;НСТДУ",
+          "page_url": "/troupe/bbazylevych/",
+          "role": "Чуб"
+        }
+      ],
       "role": "Чуб"
     }
   ],
