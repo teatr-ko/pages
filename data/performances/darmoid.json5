@@ -78,7 +78,7 @@
         {
           "has_page": true,
           "name": "Мардарович&nbsp;Соломія",
-          "page_url": "/troupe/mardarovych/",
+          "page_url": "/manager/mardarovych/",
           "role": "Боса"
         },
         {
@@ -124,7 +124,7 @@
         {
           "has_page": true,
           "name": "Мардарович&nbsp;Соломія",
-          "page_url": "/troupe/mardarovych/",
+          "page_url": "/manager/mardarovych/",
           "role": "Колоски"
         },
         {
@@ -251,9 +251,9 @@
       "role": "Музичне&nbsp;оформлення"
     },
     {
-      "has_page": false,
+      "has_page": true,
       "name": "Воротняк&nbsp;Мирослава, з. д.&nbsp;м.&nbsp;України",
-      "page_url": null,
+      "page_url": "/manager/mvorotniyak/",
       "role": "Балетмейстер"
     },
     {

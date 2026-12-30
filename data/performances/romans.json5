@@ -258,9 +258,9 @@
       "role": "Сценографія та&nbsp;костюми"
     },
     {
-      "has_page": false,
+      "has_page": true,
       "name": "Воротняк&nbsp;Мирослава, з. д.&nbsp;м.&nbsp;України",
-      "page_url": null,
+      "page_url": "/manager/mvorotniyak/",
       "role": "Пластичне&nbsp;вирішення"
     },
     {
@@ -270,9 +270,9 @@
       "role": "Асистент&nbsp;режисера"
     },
     {
-      "has_page": false,
+      "has_page": true,
       "name": "Воротняк&nbsp;Мирослава, з. д.&nbsp;м.&nbsp;України",
-      "page_url": null,
+      "page_url": "/manager/mvorotniyak/",
       "role": "Асистент&nbsp;режисера"
     }
   ]

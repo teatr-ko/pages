@@ -1,0 +1,124 @@
+{
+  "_page": {
+    "output": "manager/mardarovych/index.html",
+    "template": "teatr/trouper"
+  },
+  "addition": "",
+  "date_of_birth": "08.10.93",
+  "full_name": "Мардарович&nbsp;Соломія",
+  "gallery": [
+    {
+      "title": " -&nbsp;Дармоїди",
+      "url": "/korg/kol/portals/teatr/troup/mardarovych/img_6577_index.jpg",
+      "url_small": "/korg/kol/portals/teatr/troup/mardarovych/img_6577_gallery.jpg"
+    },
+    {
+      "title": " -&nbsp;Дармоїди",
+      "url": "/korg/kol/portals/teatr/troup/mardarovych/zp1_8851_index.jpg",
+      "url_small": "/korg/kol/portals/teatr/troup/mardarovych/zp1_8851_gallery.jpg"
+    },
+    {
+      "title": " - Лісова&nbsp;пісня",
+      "url": "/korg/kol/portals/teatr/troup/mardarovych/19.04.26_33_index.jpg",
+      "url_small": "/korg/kol/portals/teatr/troup/mardarovych/19.04.26_33_gallery.jpg"
+    },
+    {
+      "title": " -&nbsp;Мауглі",
+      "url": "/korg/kol/portals/teatr/troup/mardarovych/img_7952_index.jpg",
+      "url_small": "/korg/kol/portals/teatr/troup/mardarovych/img_7952_gallery.jpg"
+    },
+    {
+      "title": " - По щучому&nbsp;велінню",
+      "url": "/korg/kol/portals/teatr/troup/mardarovych/photo_2026-01-23_22-35-10_small_index.jpg",
+      "url_small": "/korg/kol/portals/teatr/troup/mardarovych/photo_2026-01-23_22-35-10_gallery.jpg"
+    },
+    {
+      "title": " - У неділю рано зілля&nbsp;копала",
+      "url": "/korg/kol/portals/teatr/troup/mardarovych/img_9164_index.jpg",
+      "url_small": "/korg/kol/portals/teatr/troup/mardarovych/img_9164_gallery.jpg"
+    }
+  ],
+  "grown_roles": [
+    {
+      "director": "Мосійчук&nbsp;Олег",
+      "performance": "<span class=\"dquo\">&#8220;</span>Кайдашева сім’я&#8221; Іван&nbsp;Нечуй-Левицький",
+      "role": "Масові&nbsp;сцени",
+      "url": "/performances/simya/"
+    },
+    {
+      "director": "Мосійчук&nbsp;Олег",
+      "performance": "<span class=\"dquo\">&#8220;</span>Лісова пісня&#8221; Леся&nbsp;Українка",
+      "role": "Русалка&nbsp;водяна, Потерчата, злидні,&nbsp;перелесники",
+      "url": "/performances/lisova/"
+    },
+    {
+      "director": "Мосійчук&nbsp;Олег",
+      "performance": "<span class=\"dquo\">&#8220;</span>Мартин Боруля&#8221; Іван&nbsp;Карпенко-Карий",
+      "role": "Служанки",
+      "url": "/performances/martyn_borylia/"
+    },
+    {
+      "director": "Кузик&nbsp;Сергій",
+      "performance": "<span class=\"dquo\">&#8220;</span>Мати-наймичка&#8221; Тарас&nbsp;Шевченко",
+      "role": "Дівчата",
+      "url": "/performances/maty/"
+    },
+    {
+      "director": "Шевченко&nbsp;Владислав",
+      "performance": "<span class=\"dquo\">&#8220;</span>Ніч перед Різдвом&#8221; М.&nbsp;Гоголь",
+      "role": "Чортиха,&nbsp;Стац-Дама",
+      "url": "/performances/nich_pered_rizdwom/"
+    },
+    {
+      "director": "Мосійчук&nbsp;Олег",
+      "performance": "<span class=\"dquo\">&#8220;</span>У неділю рано зілля копала&#8221; за твором Ольги&nbsp;Кобилянської",
+      "role": "Цигани,&nbsp;гуцули",
+      "url": "/performances/y_nediliu_rano/"
+    },
+    {
+      "director": "Чиборак Дмитро,&nbsp;н.а.&nbsp;України",
+      "performance": "<span class=\"dquo\">&#8220;</span>Украдене щастя&#8221; Іван&nbsp;Франко",
+      "role": "Дівчина",
+      "url": "/performances/ukradene/"
+    }
+  ],
+  "image": {
+    "url": "/korg/kol/portals/teatr/troup/photo_2026-09-10_16-16-02_fh_gal_ix.jpg",
+    "url_small": "/korg/kol/portals/teatr/troup/photo_2026-09-10_16-16-02_gallery.jpg"
+  },
+  "kids_roles": [
+    {
+      "director": "Базилевич&nbsp;Богдан,&nbsp;член&nbsp;НСТДУ",
+      "performance": "<span class=\"dquo\">&#8220;</span>Дармоїди&#8221; В.&nbsp;Селезінка",
+      "role": "Боса, Колоски",
+      "url": "/performances/darmoid/"
+    },
+    {
+      "director": "Сініков&nbsp;Віталій",
+      "performance": "<span class=\"dquo\">&#8220;</span>Казка про Ксеню і Дванадцять місяців&#8221; Богдан&nbsp;Лепкий",
+      "role": "Балет",
+      "url": "/performances/kazka_pro_Kseniu/"
+    },
+    {
+      "director": "Мельничук&nbsp;Дмитро",
+      "performance": "<span class=\"dquo\">&#8220;</span>Мауглі&#8221; Д.Мельничук (за мотивами&nbsp;Р.Кіплінга)",
+      "role": "Вовки",
+      "url": "/performances/mauhli/"
+    },
+    {
+      "director": "Мосійчук&nbsp;Олег",
+      "performance": "<span class=\"dquo\">&#8220;</span>По щучому велінню&#8221;&nbsp;М.Кропивницький",
+      "role": "Цигани, весільні&nbsp;гості",
+      "url": "/performances/po_shchuchomy/"
+    },
+    {
+      "director": "Гусаков&nbsp;Дмитро",
+      "performance": "<span class=\"dquo\">&#8220;</span>Тореадори з Васюківки&#8221; Всеволод&nbsp;Нестайко",
+      "role": "АНТОНЧИК",
+      "url": "/performances/toreador/"
+    }
+  ],
+  "on_the_stage": "23.09.25",
+  "position": "",
+  "staff": []
+}

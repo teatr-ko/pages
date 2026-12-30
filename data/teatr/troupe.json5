@@ -115,17 +115,6 @@
         "url": "/troupe/rmardariy/"
       },
       {
-        "full_name": "Мардарович&nbsp;Соломія",
-        "has_page": true,
-        "image": {
-          "name": "Мардарович&nbsp;Соломія",
-          "url": "/korg/kol/portals/teatr/troup/photo_2026-09-10_16-16-02_fh_gal_ix.jpg"
-        },
-        "url": "/troupe/mardarovych/"
-      }
-    ],
-    [
-      {
         "full_name": "Моцок Любов,&nbsp;членкиня&nbsp;НСТДУ",
         "has_page": true,
         "image": {
@@ -133,7 +122,9 @@
           "url": "/korg/kol/portals/teatr/troup/lmotsok/photo_2026-09-11_10-58-30_(2)_fh_gal_ix.jpg"
         },
         "url": "/troupe/lmotsok/"
-      },
+      }
+    ],
+    [
       {
         "full_name": "Никируй&nbsp;Олег",
         "has_page": true,
@@ -142,9 +133,7 @@
           "url": "/korg/kol/portals/teatr/troup/photo_2026-09-11_10-58-33_(2)_fh_gal_ix.jpg"
         },
         "url": "/troupe/nykyrujoleg/"
-      }
-    ],
-    [
+      },
       {
         "full_name": "Новицький&nbsp;Захарій,&nbsp;член&nbsp;НСТДУ",
         "has_page": true,
@@ -153,7 +142,9 @@
           "url": "/korg/kol/portals/teatr/troup/znovytskiy/photo_2026-09-11_10-58-30_(3)_fh_gal_ix.jpg"
         },
         "url": "/troupe/znovytskiy/"
-      },
+      }
+    ],
+    [
       {
         "full_name": "Новосад&nbsp;Дмитро",
         "has_page": true,
@@ -162,9 +153,7 @@
           "url": "/korg/kol/portals/teatr/troup/novosad_d/novosad__gal_ix.jpg"
         },
         "url": "/troupe/novosad_d/"
-      }
-    ],
-    [
+      },
       {
         "full_name": "Первун&nbsp;Світлана",
         "has_page": true,
@@ -173,7 +162,9 @@
           "url": "/korg/kol/portals/teatr/troup/spervun/photo_2026-09-11_10-58-33_(3)_fh_gal_ix.jpg"
         },
         "url": "/troupe/spervun/"
-      },
+      }
+    ],
+    [
       {
         "full_name": "Петрик&nbsp;Інна",
         "has_page": true,
@@ -182,9 +173,7 @@
           "url": "/korg/kol/portals/teatr/troup/petryk_i/photo_2026-09-11_10-58-30_(4)_fh_gal_ix.jpg"
         },
         "url": "/troupe/petryk_i/"
-      }
-    ],
-    [
+      },
       {
         "full_name": "Сагалюк&nbsp;Катерина",
         "has_page": true,
@@ -193,7 +182,9 @@
           "url": "/korg/kol/portals/teatr/troup/novyckak/photo_2026-09-11_10-58-30_(5)_fh_gal_ix.jpg"
         },
         "url": "/troupe/novyckak/"
-      },
+      }
+    ],
+    [
       {
         "full_name": "Угорська-Геник Галина,&nbsp;членкиня&nbsp;НСТДУ",
         "has_page": true,
@@ -202,9 +193,7 @@
           "url": "/korg/kol/portals/teatr/troup/huhorska/photo_2026-09-11_10-58-30_(6)_fh_gal_ix.jpg"
         },
         "url": "/troupe/huhorska/"
-      }
-    ],
-    [
+      },
       {
         "full_name": "Феняк&nbsp;Вікторія",
         "has_page": true,
@@ -213,7 +202,9 @@
           "url": "/korg/kol/portals/teatr/troup/photo_2026-09-11_10-58-36_(3)_fh_gal_ix.jpg"
         },
         "url": "/troupe/185/"
-      },
+      }
+    ],
+    [
       {
         "full_name": "Філімонов Артур,&nbsp;член&nbsp;НСТДУ",
         "has_page": true,
@@ -222,9 +213,7 @@
           "url": "/korg/kol/portals/teatr/troup/filimonov/photo_2026-09-11_10-58-35_(2)_fh_gal_ix.jpg"
         },
         "url": "/troupe/filimonov/"
-      }
-    ],
-    [
+      },
       {
         "full_name": "Філімонова Олександра,&nbsp;членкиня&nbsp;НСТДУ",
         "has_page": true,
@@ -233,7 +222,9 @@
           "url": "/korg/kol/portals/teatr/troup/oskrygunec/photo_2026-09-11_10-58-33_(4)_fh_gal_ix.jpg"
         },
         "url": "/troupe/oskrygunec/"
-      },
+      }
+    ],
+    [
       {
         "full_name": "Чиборак&nbsp;Уляна",
         "has_page": true,
@@ -242,9 +233,7 @@
           "url": "/korg/kol/portals/teatr/troup/uchuborak/photo_2026-09-11_10-58-34_fh_gal_ix.jpg"
         },
         "url": "/troupe/uchuborak/"
-      }
-    ],
-    [
+      },
       {
         "full_name": "Якубів Ольга,&nbsp;членкиня&nbsp;НСТДУ",
         "has_page": true,
@@ -253,8 +242,7 @@
           "url": "/korg/kol/portals/teatr/troup/ohnatiuk/photo_2026-09-11_10-58-35_(3)_fh_gal_ix.jpg"
         },
         "url": "/troupe/ohnatiuk/"
-      },
-      null
+      }
     ]
   ]
 }

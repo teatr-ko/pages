@@ -109,9 +109,9 @@
           "role": "Глядачі анатомічного&nbsp;театру"
         },
         {
-          "has_page": false,
+          "has_page": true,
           "name": "Воротняк&nbsp;Мирослава, з. д.&nbsp;м.&nbsp;України",
-          "page_url": null,
+          "page_url": "/manager/mvorotniyak/",
           "role": "Глядачі анатомічного&nbsp;театру"
         },
         {
@@ -320,9 +320,9 @@
       "role": "Художник-постановник"
     },
     {
-      "has_page": false,
+      "has_page": true,
       "name": "Воротняк&nbsp;Мирослава, з. д.&nbsp;м.&nbsp;України",
-      "page_url": null,
+      "page_url": "/manager/mvorotniyak/",
       "role": "Режисер із&nbsp;пластики"
     }
   ]
